@@ -1,0 +1,41 @@
+{
+  "fileFormat": 1,
+  "version": "3.6.0",
+  "date": "2026-12-30",
+  "notes": [
+    "Search: one box for names and Fast entry – when what you type is a valid entry (dmu 107 f x2 it), you see the card and Enter adds it",
+    "Deckbuilder: choose a card as the deck's cover, shown in the deck list and next to the deck's name – update all your computers, 3.5.0 drops the cover when it saves a deck",
+    "Card overlay: Turn over (or the F key) shows the back of double-faced cards",
+    "The card database updates itself about once a week, in the background – you can switch it off on the Data page",
+    "Collection value: the change counts only price movements, no longer the cards you add or remove",
+    "Every page has the same width, and Sets and Data use two columns",
+    "Fixed: in the Deckbuilder and Cubes the enlarged card stayed on screen after a new search"
+  ],
+  "page": "https://github.com/jacoviv/jacosbinder-updates/releases/tag/v3.6.0",
+  "files": {
+    "flatpak": {
+      "name": "jacosbinder-3.6.0.flatpak",
+      "url": "https://github.com/jacoviv/jacosbinder-updates/releases/download/v3.6.0/jacosbinder-3.6.0.flatpak",
+      "size": 4222456,
+      "sha256": "4a919cdacfa6b4d43a4fcc6a4aa476a464cad9bb247de5b38add034e3c730c16"
+    },
+    "linux": {
+      "name": "jacosbinder-3.6.0-linux-amd64",
+      "url": "https://github.com/jacoviv/jacosbinder-updates/releases/download/v3.6.0/jacosbinder-3.6.0-linux-amd64",
+      "size": 13121632,
+      "sha256": "c95a53d612580f49dee6e12a2954c81a0fefcef99854b3459a04fae3b0e44dc9"
+    },
+    "windows-installer": {
+      "name": "jacosbinder-3.6.0-setup.exe",
+      "url": "https://github.com/jacoviv/jacosbinder-updates/releases/download/v3.6.0/jacosbinder-3.6.0-setup.exe",
+      "size": 4106302,
+      "sha256": "aec53fd8af333e136a5e93dfc61793637d895e20c3413dc1ad78f2813f5c58c9"
+    },
+    "windows-zip": {
+      "name": "jacosbinder-3.6.0-portable.zip",
+      "url": "https://github.com/jacoviv/jacosbinder-updates/releases/download/v3.6.0/jacosbinder-3.6.0-portable.zip",
+      "size": 5162218,
+      "sha256": "716e98464bf685bdee0d1eb9cfa367f5245fec9310fe989adcee09196bc5f55a"
+    }
+  }
+}
